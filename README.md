@@ -48,3 +48,7 @@ Docker only passes on the ports that are set when the container is created:
 ## Debugging
 
 `<container name>.log` shows what is announced. To see what your iPhone sends, copy `hap-debug.json` to `~/homebridge/.uix-hb-service-homebridge-startup.json` and restart Homebridge. Remove that copy to turn it off.
+
+## License
+
+[MIT](LICENSE)
