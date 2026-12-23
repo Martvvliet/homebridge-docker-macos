@@ -1,0 +1,4 @@
+{
+  "debugMode": false,
+  "env": { "DEBUG": "HAP-NodeJS:EventedHTTPServer*" }
+}
